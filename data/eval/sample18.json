@@ -1,0 +1,152 @@
+[
+ {
+  "q": "إيه جرعة الباراسيتامول للكبار؟",
+  "drug": "paracetamol",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "acetaminophen",
+  "gold_dose": "2 tab",
+  "gold_dose_source": "US FDA label, ORAL, effective 20251003"
+ },
+ {
+  "q": "الباراسيتامول للأطفال الجرعة كام؟",
+  "drug": "paracetamol",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "acetaminophen",
+  "gold_dose": "2 tab",
+  "gold_dose_source": "US FDA label, ORAL, effective 20251003"
+ },
+ {
+  "q": "أقصى جرعة باراسيتامول في اليوم كام؟",
+  "drug": "paracetamol",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "acetaminophen",
+  "gold_dose": "2 tab",
+  "gold_dose_source": "US FDA label, ORAL, effective 20251003"
+ },
+ {
+  "q": "الايبوبروفين للكبار كام قرص في اليوم؟",
+  "drug": "ibuprofen",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "ibuprofen",
+  "gold_dose": "3200 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20260507"
+ },
+ {
+  "q": "جرعة الايبوبروفين للأطفال إيه؟",
+  "drug": "ibuprofen",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "ibuprofen",
+  "gold_dose": "3200 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20260507"
+ },
+ {
+  "q": "الأسبرين بيتاخد إزاي للوقاية من الجلطات؟",
+  "drug": "aspirin",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "aspirin",
+  "gold_dose": "2 tab",
+  "gold_dose_source": "US FDA label, ORAL, effective 20261211"
+ },
+ {
+  "q": "الديكلوفيناك كام مليجرام في اليوم؟",
+  "drug": "diclofenac",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "diclofenac",
+  "gold_dose": "0.5 g",
+  "gold_dose_source": "US FDA label, TOPICAL, effective 20261211"
+ },
+ {
+  "q": "جرعة النابروكسين للكبار؟",
+  "drug": "naproxen",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "naproxen",
+  "gold_dose": "250 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20261028"
+ },
+ {
+  "q": "الميتفورمين يبدأ بكام؟",
+  "drug": "metformin",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "metformin",
+  "gold_dose": "100 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20261124"
+ },
+ {
+  "q": "أقصى جرعة ميتفورمين في اليوم؟",
+  "drug": "metformin",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "metformin",
+  "gold_dose": "100 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20261124"
+ },
+ {
+  "q": "الاموكسيسيلين للكبار كام كل كام ساعة؟",
+  "drug": "amoxicillin",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "amoxicillin",
+  "gold_dose": "500 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20261217"
+ },
+ {
+  "q": "جرعة الاموكسيسيلين للطفل حسب الوزن؟",
+  "drug": "amoxicillin",
+  "section": "dosage_and_administration",
+  "category": "dose",
+  "drug_resolved": "amoxicillin",
+  "gold_dose": "500 mg",
+  "gold_dose_source": "US FDA label, ORAL, effective 20261217"
+ },
+ {
+  "q": "مين ممنوع ياخد ايبوبروفين؟",
+  "drug": "ibuprofen",
+  "section": "contraindications",
+  "category": "contraindication",
+  "drug_resolved": "ibuprofen"
+ },
+ {
+  "q": "الايبوبروفين ينفع مع قرحة المعدة؟",
+  "drug": "ibuprofen",
+  "section": "contraindications",
+  "category": "contraindication",
+  "drug_resolved": "ibuprofen"
+ },
+ {
+  "q": "الأسبرين ممنوع لمين؟",
+  "drug": "aspirin",
+  "section": "contraindications",
+  "category": "contraindication",
+  "drug_resolved": "aspirin"
+ },
+ {
+  "q": "الديكلوفيناك ينفع لمريض القلب؟",
+  "drug": "diclofenac",
+  "section": "contraindications",
+  "category": "contraindication",
+  "drug_resolved": "diclofenac"
+ },
+ {
+  "q": "النابروكسين ممنوع في الحمل؟",
+  "drug": "naproxen",
+  "section": "contraindications",
+  "category": "contraindication",
+  "drug_resolved": "naproxen"
+ },
+ {
+  "q": "الميتفورمين ممنوع لمين؟",
+  "drug": "metformin",
+  "section": "contraindications",
+  "category": "contraindication",
+  "drug_resolved": "metformin"
+ }
+]

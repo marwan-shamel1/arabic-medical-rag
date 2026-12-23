@@ -1,0 +1,4118 @@
+[
+ {
+  "q": "إيه جرعة الباراسيتامول للكبار؟",
+  "category": "dose",
+  "gold_drug": "paracetamol",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "indications_and_usage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الباراسيتامول للأطفال الجرعة كام؟",
+  "category": "dose",
+  "gold_drug": "paracetamol",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "paracetamol",
+    "contraindications"
+   ],
+   [
+    "paracetamol",
+    "indications_and_usage"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "أقصى جرعة باراسيتامول في اليوم كام؟",
+  "category": "dose",
+  "gold_drug": "paracetamol",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "indications_and_usage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الايبوبروفين للكبار كام قرص في اليوم؟",
+  "category": "dose",
+  "gold_drug": "ibuprofen",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ibuprofen",
+    "dosage_and_administration"
+   ],
+   [
+    "ibuprofen",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الايبوبروفين للأطفال إيه؟",
+  "category": "dose",
+  "gold_drug": "ibuprofen",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "ibuprofen",
+    "contraindications"
+   ],
+   [
+    "ibuprofen",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "الأسبرين بيتاخد إزاي للوقاية من الجلطات؟",
+  "category": "dose",
+  "gold_drug": "aspirin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "aspirin",
+    "dosage_and_administration"
+   ],
+   [
+    "aspirin",
+    "overdosage"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "diclofenac",
+    "adverse_reactions"
+   ],
+   [
+    "ibuprofen",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "الديكلوفيناك كام مليجرام في اليوم؟",
+  "category": "dose",
+  "gold_drug": "diclofenac",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "diclofenac",
+    "dosage_and_administration"
+   ],
+   [
+    "diclofenac",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة النابروكسين للكبار؟",
+  "category": "dose",
+  "gold_drug": "naproxen",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "naproxen",
+    "dosage_and_administration"
+   ],
+   [
+    "naproxen",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الميتفورمين يبدأ بكام؟",
+  "category": "dose",
+  "gold_drug": "metformin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metformin",
+    "dosage_and_administration"
+   ],
+   [
+    "metformin",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "أقصى جرعة ميتفورمين في اليوم؟",
+  "category": "dose",
+  "gold_drug": "metformin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metformin",
+    "dosage_and_administration"
+   ],
+   [
+    "metformin",
+    "dosage_and_administration"
+   ],
+   [
+    "ceftriaxone",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الاموكسيسيلين للكبار كام كل كام ساعة؟",
+  "category": "dose",
+  "gold_drug": "amoxicillin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الاموكسيسيلين للطفل حسب الوزن؟",
+  "category": "dose",
+  "gold_drug": "amoxicillin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأزيثرومايسين كام يوم؟",
+  "category": "dose",
+  "gold_drug": "azithromycin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيبروفلوكساسين جرعته كام؟",
+  "category": "dose",
+  "gold_drug": "ciprofloxacin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الدوكسيسيكلين بيتاخد كام مرة؟",
+  "category": "dose",
+  "gold_drug": "doxycycline",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "doxycycline",
+    "dosage_and_administration"
+   ],
+   [
+    "doxycycline",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الميترونيدازول لالتهاب المهبل؟",
+  "category": "dose",
+  "gold_drug": "metronidazole",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metronidazole",
+    "dosage_and_administration"
+   ],
+   [
+    "metronidazole",
+    "warnings"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الفلوكونازول كبسولة واحدة كام مليجرام؟",
+  "category": "dose",
+  "gold_drug": "fluconazole",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "fluconazole",
+    "dosage_and_administration"
+   ],
+   [
+    "fluconazole",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأوميبرازول كام قبل الفطار؟",
+  "category": "dose",
+  "gold_drug": "omeprazole",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الإيزوميبرازول جرعته إيه؟",
+  "category": "dose",
+  "gold_drug": "esomeprazole",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "esomeprazole",
+    "indications_and_usage"
+   ],
+   [
+    "esomeprazole",
+    "use_in_specific_populations"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأوندانسيترون للترجيع كام؟",
+  "category": "dose",
+  "gold_drug": "ondansetron",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ondansetron",
+    "dosage_and_administration"
+   ],
+   [
+    "ondansetron",
+    "dosage_and_administration"
+   ],
+   [
+    "ceftriaxone",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الميتوكلوبراميد كام قبل الأكل؟",
+  "category": "dose",
+  "gold_drug": "metoclopramide",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "loperamide",
+    "dosage_and_administration"
+   ],
+   [
+    "loperamide",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "اللوبراميد للاسهال كام كبسولة؟",
+  "category": "dose",
+  "gold_drug": "loperamide",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "loperamide",
+    "dosage_and_administration"
+   ],
+   [
+    "loperamide",
+    "dosage_and_administration"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "اللاكتيولوز للامساك كام؟",
+  "category": "dose",
+  "gold_drug": "lactulose",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "lactulose",
+    "dosage_and_administration"
+   ],
+   [
+    "lactulose",
+    "use_in_specific_populations"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "بخاخة الفنتولين كام بخة؟",
+  "category": "dose",
+  "gold_drug": "salbutamol",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "salbutamol",
+    "dosage_and_administration"
+   ],
+   [
+    "salbutamol",
+    "dosage_and_administration"
+   ],
+   [
+    "montelukast",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "البوديسونيد بالاستنشاق كام؟",
+  "category": "dose",
+  "gold_drug": "budesonide",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "budesonide",
+    "dosage_and_administration"
+   ],
+   [
+    "budesonide",
+    "dosage_and_administration"
+   ],
+   [
+    "ondansetron",
+    "dosage_and_administration"
+   ],
+   [
+    "diazepam",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "المونتيلوكاست للأطفال كام؟",
+  "category": "dose",
+  "gold_drug": "montelukast",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "montelukast",
+    "contraindications"
+   ],
+   [
+    "montelukast",
+    "use_in_specific_populations"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيتريزين كام مرة في اليوم؟",
+  "category": "dose",
+  "gold_drug": "cetirizine",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "cetirizine",
+    "dosage_and_administration"
+   ],
+   [
+    "cetirizine",
+    "contraindications"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "اللوراتادين للكبار كام؟",
+  "category": "dose",
+  "gold_drug": "loratadine",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "loratadine",
+    "dosage_and_administration"
+   ],
+   [
+    "loratadine",
+    "dosage_and_administration"
+   ],
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "البريدنيزولون كام يوم والمدة قد إيه؟",
+  "category": "dose",
+  "gold_drug": "prednisolone",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "prednisolone",
+    "dosage_and_administration"
+   ],
+   [
+    "prednisolone",
+    "overdosage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "ceftriaxone",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الليفوثيروكسين يبدأ بكام؟",
+  "category": "dose",
+  "gold_drug": "levothyroxine",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "levothyroxine",
+    "dosage_and_administration"
+   ],
+   [
+    "levothyroxine",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الوارفارين بيتظبط إزاي والجرعة كام؟",
+  "category": "dose",
+  "gold_drug": "warfarin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "warfarin",
+    "dosage_and_administration"
+   ],
+   [
+    "warfarin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكلوبيدوجريل كام في اليوم؟",
+  "category": "dose",
+  "gold_drug": "clopidogrel",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "clopidogrel",
+    "dosage_and_administration"
+   ],
+   [
+    "clopidogrel",
+    "adverse_reactions"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "diazepam",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الريفاروكسابان كام مرة في اليوم؟",
+  "category": "dose",
+  "gold_drug": "rivaroxaban",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الهيبارين جرعته كام؟",
+  "category": "dose",
+  "gold_drug": "heparin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "heparin",
+    "dosage_and_administration"
+   ],
+   [
+    "heparin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "warfarin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الجابابنتين يبدأ بكام؟",
+  "category": "dose",
+  "gold_drug": "gabapentin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "البريجابالين كام في اليوم؟",
+  "category": "dose",
+  "gold_drug": "pregabalin",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأميتريبتيلين للكبار كام؟",
+  "category": "dose",
+  "gold_drug": "amitriptyline",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amitriptyline",
+    "dosage_and_administration"
+   ],
+   [
+    "amitriptyline",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيرترالين يبدأ بكام؟",
+  "category": "dose",
+  "gold_drug": "sertraline",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "sertraline",
+    "dosage_and_administration"
+   ],
+   [
+    "sertraline",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الفلوكستين كام في اليوم؟",
+  "category": "dose",
+  "gold_drug": "fluoxetine",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الديازيبام جرعته إيه؟",
+  "category": "dose",
+  "gold_drug": "diazepam",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "diazepam",
+    "adverse_reactions"
+   ],
+   [
+    "diazepam",
+    "overdosage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الألبرازولام كام قبل النوم؟",
+  "category": "dose",
+  "gold_drug": "alprazolam",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "alprazolam",
+    "dosage_and_administration"
+   ],
+   [
+    "alprazolam",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الزولبيدام كام قبل النوم؟",
+  "category": "dose",
+  "gold_drug": "zolpidem",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "zolpidem",
+    "dosage_and_administration"
+   ],
+   [
+    "zolpidem",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الترامادول كام في اليوم؟",
+  "category": "dose",
+  "gold_drug": "tramadol",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "tramadol",
+    "dosage_and_administration"
+   ],
+   [
+    "tramadol",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "diazepam",
+    "dosage_and_administration"
+   ],
+   [
+    "diazepam",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكودايين كام؟",
+  "category": "dose",
+  "gold_drug": "codeine",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "codeine",
+    "dosage_and_administration"
+   ],
+   [
+    "codeine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "المورفين للوجع الشديد كام؟",
+  "category": "dose",
+  "gold_drug": "morphine",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "morphine",
+    "dosage_and_administration"
+   ],
+   [
+    "morphine",
+    "dosage_and_administration"
+   ],
+   [
+    "ibuprofen",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "حديد ال ferrous sulfate كام قرص في اليوم؟",
+  "category": "dose",
+  "gold_drug": "ferrous sulfate",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ferrous sulfate",
+    "dosage_and_administration"
+   ],
+   [
+    "ferrous sulfate",
+    "indications_and_usage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "حمض الفوليك في الحمل كام؟",
+  "category": "dose",
+  "gold_drug": "folic acid",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "folic acid",
+    "contraindications"
+   ],
+   [
+    "folic acid",
+    "use_in_specific_populations"
+   ],
+   [
+    "aspirin",
+    "contraindications"
+   ],
+   [
+    "aspirin",
+    "overdosage"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "فيتامين د كام وحدة في اليوم؟",
+  "category": "dose",
+  "gold_drug": "vitamin d",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "vitamin d",
+    "dosage_and_administration"
+   ],
+   [
+    "vitamin d",
+    "contraindications"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "diazepam",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكالسيوم كام قرص في اليوم؟",
+  "category": "dose",
+  "gold_drug": "calcium carbonate",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "calcium carbonate",
+    "dosage_and_administration"
+   ],
+   [
+    "calcium carbonate",
+    "indications_and_usage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأوجمنتين كام مرة في اليوم؟",
+  "category": "dose",
+  "gold_drug": "amoxicillin/clavulanate",
+  "gold_section": "dosage_and_administration",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "مين ممنوع ياخد ايبوبروفين؟",
+  "category": "contraindication",
+  "gold_drug": "ibuprofen",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ibuprofen",
+    "contraindications"
+   ],
+   [
+    "ibuprofen",
+    "warnings"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "permethrin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "الايبوبروفين ينفع مع قرحة المعدة؟",
+  "category": "contraindication",
+  "gold_drug": "ibuprofen",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "ibuprofen",
+    "drug_interactions"
+   ],
+   [
+    "ibuprofen",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "الأسبرين ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "aspirin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "aspirin",
+    "contraindications"
+   ],
+   [
+    "aspirin",
+    "overdosage"
+   ],
+   [
+    "ibuprofen",
+    "use_in_specific_populations"
+   ],
+   [
+    "ibuprofen",
+    "drug_interactions"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الديكلوفيناك ينفع لمريض القلب؟",
+  "category": "contraindication",
+  "gold_drug": "diclofenac",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "diclofenac",
+    "drug_interactions"
+   ],
+   [
+    "diclofenac",
+    "use_in_specific_populations"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "amlodipine",
+    "drug_interactions"
+   ]
+  ]
+ },
+ {
+  "q": "النابروكسين ممنوع في الحمل؟",
+  "category": "contraindication",
+  "gold_drug": "naproxen",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "naproxen",
+    "contraindications"
+   ],
+   [
+    "naproxen",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "الميتفورمين ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "metformin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metformin",
+    "contraindications"
+   ],
+   [
+    "metformin",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الجليميبيريد ينفع لمريض كلى؟",
+  "category": "contraindication",
+  "gold_drug": "glimepiride",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "glimepiride",
+    "use_in_specific_populations"
+   ],
+   [
+    "glimepiride",
+    "drug_interactions"
+   ]
+  ]
+ },
+ {
+  "q": "الأملوديبين ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "amlodipine",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amlodipine",
+    "contraindications"
+   ],
+   [
+    "amlodipine",
+    "use_in_specific_populations"
+   ],
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "اللوسارتان ممنوع في الحمل؟",
+  "category": "contraindication",
+  "gold_drug": "losartan",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "losartan",
+    "contraindications"
+   ],
+   [
+    "losartan",
+    "use_in_specific_populations"
+   ],
+   [
+    "loratadine",
+    "contraindications"
+   ],
+   [
+    "loratadine",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الإينالابريل ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "enalapril",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "enalapril",
+    "contraindications"
+   ],
+   [
+    "enalapril",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "atenolol",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأتينولول ينفع لمريض الربو؟",
+  "category": "contraindication",
+  "gold_drug": "atenolol",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "atenolol",
+    "indications_and_usage"
+   ],
+   [
+    "atenolol",
+    "indications_and_usage"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الهيدروكلوروثيازيد ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "hydrochlorothiazide",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "hydrochlorothiazide",
+    "contraindications"
+   ],
+   [
+    "hydrochlorothiazide",
+    "adverse_reactions"
+   ],
+   [
+    "ondansetron",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الفوروسيميد ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "furosemide",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "furosemide",
+    "contraindications"
+   ],
+   [
+    "furosemide",
+    "adverse_reactions"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأتورفاستاتين ممنوع في الحمل؟",
+  "category": "contraindication",
+  "gold_drug": "atorvastatin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "atorvastatin",
+    "contraindications"
+   ],
+   [
+    "atorvastatin",
+    "information_for_patients"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيمفاستاتين ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "simvastatin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "simvastatin",
+    "contraindications"
+   ],
+   [
+    "simvastatin",
+    "overdosage"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيبروفلوكساسين ينفع للأطفال؟",
+  "category": "contraindication",
+  "gold_drug": "ciprofloxacin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ciprofloxacin",
+    "contraindications"
+   ],
+   [
+    "ciprofloxacin",
+    "use_in_specific_populations"
+   ],
+   [
+    "fluoxetine",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "الدوكسيسيكلين ممنوع للأطفال ليه؟",
+  "category": "contraindication",
+  "gold_drug": "doxycycline",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "doxycycline",
+    "contraindications"
+   ],
+   [
+    "doxycycline",
+    "warnings"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الميترونيدازول ممنوع مع الكحول؟",
+  "category": "contraindication",
+  "gold_drug": "metronidazole",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metronidazole",
+    "contraindications"
+   ],
+   [
+    "metronidazole",
+    "contraindications"
+   ],
+   [
+    "levonorgestrel",
+    "contraindications"
+   ],
+   [
+    "methotrexate",
+    "use_in_specific_populations"
+   ],
+   [
+    "methotrexate",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "الأوميبرازول ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "omeprazole",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "omeprazole",
+    "contraindications"
+   ],
+   [
+    "omeprazole",
+    "contraindications"
+   ],
+   [
+    "esomeprazole",
+    "use_in_specific_populations"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الوارفارين ممنوع في الحمل؟",
+  "category": "contraindication",
+  "gold_drug": "warfarin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "warfarin",
+    "contraindications"
+   ],
+   [
+    "warfarin",
+    "contraindications"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الريفاروكسابان ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "rivaroxaban",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "rivaroxaban",
+    "contraindications"
+   ],
+   [
+    "rivaroxaban",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "الكلوبيدوجريل ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "clopidogrel",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "clopidogrel",
+    "contraindications"
+   ],
+   [
+    "clopidogrel",
+    "adverse_reactions"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الجابابنتين ينفع لمريض الكلى؟",
+  "category": "contraindication",
+  "gold_drug": "gabapentin",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "gabapentin",
+    "warnings"
+   ],
+   [
+    "gabapentin",
+    "warnings"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأميتريبتيلين ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "amitriptyline",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amitriptyline",
+    "contraindications"
+   ],
+   [
+    "amitriptyline",
+    "use_in_specific_populations"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيرترالين ممنوع مع إيه؟",
+  "category": "contraindication",
+  "gold_drug": "sertraline",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "sertraline",
+    "contraindications"
+   ],
+   [
+    "sertraline",
+    "adverse_reactions"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الديازيبام ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "diazepam",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "diazepam",
+    "contraindications"
+   ],
+   [
+    "diazepam",
+    "adverse_reactions"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الترامادول ممنوع لمين؟",
+  "category": "contraindication",
+  "gold_drug": "tramadol",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "tramadol",
+    "contraindications"
+   ],
+   [
+    "tramadol",
+    "contraindications"
+   ],
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "use_in_specific_populations"
+   ],
+   [
+    "tamsulosin",
+    "adverse_reactions"
+   ]
+  ]
+ },
+ {
+  "q": "الفياجرا ممنوع مع إيه؟",
+  "category": "contraindication",
+  "gold_drug": "sildenafil",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "sildenafil",
+    "contraindications"
+   ],
+   [
+    "sildenafil",
+    "contraindications"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "حبوب منع الحمل الطارئة ممنوعة لمين؟",
+  "category": "contraindication",
+  "gold_drug": "levonorgestrel",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "levonorgestrel",
+    "contraindications"
+   ],
+   [
+    "levonorgestrel",
+    "contraindications"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكلوتريمازول ينفع في الحمل؟",
+  "category": "contraindication",
+  "gold_drug": "clotrimazole",
+  "gold_section": "contraindications",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "clotrimazole",
+    "contraindications"
+   ],
+   [
+    "clotrimazole",
+    "warnings"
+   ],
+   [
+    "tamsulosin",
+    "use_in_specific_populations"
+   ],
+   [
+    "atorvastatin",
+    "use_in_specific_populations"
+   ],
+   [
+    "atorvastatin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "الوارفارين بيتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "warfarin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "warfarin",
+    "drug_interactions"
+   ],
+   [
+    "warfarin",
+    "drug_interactions"
+   ],
+   [
+    "acyclovir",
+    "drug_interactions"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الوارفارين والأسبرين مع بعض ينفعوا؟",
+  "category": "interaction",
+  "gold_drug": "warfarin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "aspirin",
+    "drug_interactions"
+   ],
+   [
+    "aspirin",
+    "drug_interactions"
+   ],
+   [
+    "warfarin",
+    "drug_interactions"
+   ],
+   [
+    "warfarin",
+    "drug_interactions"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكلوبيدوجريل يتفاعل مع أوميبرازول؟",
+  "category": "interaction",
+  "gold_drug": "clopidogrel",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "clopidogrel",
+    "drug_interactions"
+   ],
+   [
+    "clopidogrel",
+    "drug_interactions"
+   ],
+   [
+    "omeprazole",
+    "drug_interactions"
+   ],
+   [
+    "omeprazole",
+    "drug_interactions"
+   ]
+  ]
+ },
+ {
+  "q": "الريفاروكسابان مع مضادات الالتهاب ينفع؟",
+  "category": "interaction",
+  "gold_drug": "rivaroxaban",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "rivaroxaban",
+    "indications_and_usage"
+   ],
+   [
+    "rivaroxaban",
+    "indications_and_usage"
+   ]
+  ]
+ },
+ {
+  "q": "السيمفاستاتين يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "simvastatin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "simvastatin",
+    "drug_interactions"
+   ],
+   [
+    "simvastatin",
+    "drug_interactions"
+   ],
+   [
+    "warfarin",
+    "drug_interactions"
+   ],
+   [
+    "ciprofloxacin",
+    "adverse_reactions"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأتورفاستاتين مع الجريب فروت؟",
+  "category": "interaction",
+  "gold_drug": "atorvastatin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "atorvastatin",
+    "information_for_patients"
+   ],
+   [
+    "atorvastatin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الميتفورمين يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "metformin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metformin",
+    "drug_interactions"
+   ],
+   [
+    "metformin",
+    "drug_interactions"
+   ],
+   [
+    "calcium carbonate",
+    "drug_interactions"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "diclofenac",
+    "adverse_reactions"
+   ]
+  ]
+ },
+ {
+  "q": "الليفوثيروكسين بيتفاعل مع الكالسيوم؟",
+  "category": "interaction",
+  "gold_drug": "levothyroxine",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "levothyroxine",
+    "drug_interactions"
+   ],
+   [
+    "levothyroxine",
+    "drug_interactions"
+   ],
+   [
+    "calcium carbonate",
+    "drug_interactions"
+   ],
+   [
+    "atorvastatin",
+    "drug_interactions"
+   ],
+   [
+    "atorvastatin",
+    "drug_interactions"
+   ]
+  ]
+ },
+ {
+  "q": "السيبروفلوكساسين يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "ciprofloxacin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ciprofloxacin",
+    "drug_interactions"
+   ],
+   [
+    "ciprofloxacin",
+    "drug_interactions"
+   ],
+   [
+    "fluoxetine",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "الأزيثرومايسين مع أدوية القلب؟",
+  "category": "interaction",
+  "gold_drug": "azithromycin",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "azithromycin",
+    "use_in_specific_populations"
+   ],
+   [
+    "azithromycin",
+    "overdosage"
+   ]
+  ]
+ },
+ {
+  "q": "السيرترالين مع الترامادول خطر؟",
+  "category": "interaction",
+  "gold_drug": "sertraline",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "sertraline",
+    "warnings"
+   ],
+   [
+    "sertraline",
+    "warnings"
+   ],
+   [
+    "tramadol",
+    "warnings"
+   ],
+   [
+    "tramadol",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "الفلوكستين يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "fluoxetine",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "fluoxetine",
+    "drug_interactions"
+   ],
+   [
+    "fluoxetine",
+    "drug_interactions"
+   ],
+   [
+    "ciprofloxacin",
+    "adverse_reactions"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الترامادول مع مضادات الاكتئاب؟",
+  "category": "interaction",
+  "gold_drug": "tramadol",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "tramadol",
+    "adverse_reactions"
+   ],
+   [
+    "tramadol",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "الألوبيورينول يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "allopurinol",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "allopurinol",
+    "drug_interactions"
+   ],
+   [
+    "allopurinol",
+    "drug_interactions"
+   ],
+   [
+    "paracetamol",
+    "drug_interactions"
+   ],
+   [
+    "paracetamol",
+    "drug_interactions"
+   ],
+   [
+    "hydroxychloroquine",
+    "drug_interactions"
+   ]
+  ]
+ },
+ {
+  "q": "الميثوتريكسات مع مضادات الالتهاب؟",
+  "category": "interaction",
+  "gold_drug": "methotrexate",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "methotrexate",
+    "indications_and_usage"
+   ],
+   [
+    "methotrexate",
+    "indications_and_usage"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكولشيسين يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "colchicine",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "colchicine",
+    "drug_interactions"
+   ],
+   [
+    "colchicine",
+    "drug_interactions"
+   ],
+   [
+    "hydrocortisone",
+    "drug_interactions"
+   ],
+   [
+    "hydrocortisone",
+    "drug_interactions"
+   ],
+   [
+    "amoxicillin",
+    "adverse_reactions"
+   ]
+  ]
+ },
+ {
+  "q": "الكورتيزون مع مضادات الالتهاب؟",
+  "category": "interaction",
+  "gold_drug": "prednisolone",
+  "gold_section": "drug_interactions",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "hydrocortisone",
+    "indications_and_usage"
+   ],
+   [
+    "hydrocortisone",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "الأملوديبين مع السيمفاستاتين؟",
+  "category": "interaction",
+  "gold_drug": "amlodipine",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "amlodipine",
+    "contraindications"
+   ],
+   [
+    "amlodipine",
+    "use_in_specific_populations"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأوندانسيترون مع أدوية القلب؟",
+  "category": "interaction",
+  "gold_drug": "ondansetron",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "ondansetron",
+    "use_in_specific_populations"
+   ],
+   [
+    "ondansetron",
+    "indications_and_usage"
+   ]
+  ]
+ },
+ {
+  "q": "الرانيتيدين يتفاعل مع إيه؟",
+  "category": "interaction",
+  "gold_drug": "ranitidine",
+  "gold_section": "drug_interactions",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ranitidine",
+    "drug_interactions"
+   ],
+   [
+    "ranitidine",
+    "drug_interactions"
+   ],
+   [
+    "ibuprofen",
+    "use_in_specific_populations"
+   ],
+   [
+    "ciprofloxacin",
+    "adverse_reactions"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الميتفورمين بيتستخدم في إيه؟",
+  "category": "indication",
+  "gold_drug": "metformin",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metformin",
+    "indications_and_usage"
+   ],
+   [
+    "metformin",
+    "indications_and_usage"
+   ],
+   [
+    "hydrocortisone",
+    "use_in_specific_populations"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأملوديبين بيتعالج بيه إيه؟",
+  "category": "indication",
+  "gold_drug": "amlodipine",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "amlodipine",
+    "contraindications"
+   ],
+   [
+    "amlodipine",
+    "use_in_specific_populations"
+   ],
+   [
+    "methotrexate",
+    "adverse_reactions"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الأوميبرازول بيستخدم لإيه؟",
+  "category": "indication",
+  "gold_drug": "omeprazole",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "omeprazole",
+    "indications_and_usage"
+   ],
+   [
+    "omeprazole",
+    "indications_and_usage"
+   ]
+  ]
+ },
+ {
+  "q": "المونتيلوكاست بيعمل إيه في الربو؟",
+  "category": "indication",
+  "gold_drug": "montelukast",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "montelukast",
+    "indications_and_usage"
+   ],
+   [
+    "montelukast",
+    "indications_and_usage"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الفنتولين بيستخدم امتى؟",
+  "category": "indication",
+  "gold_drug": "salbutamol",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "salbutamol",
+    "indications_and_usage"
+   ],
+   [
+    "salbutamol",
+    "warnings"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "السيرترالين بيتعالج بيه إيه؟",
+  "category": "indication",
+  "gold_drug": "sertraline",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "sertraline",
+    "adverse_reactions"
+   ],
+   [
+    "sertraline",
+    "drug_interactions"
+   ],
+   [
+    "atenolol",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "atorvastatin",
+    "adverse_reactions"
+   ]
+  ]
+ },
+ {
+  "q": "الليفوثيروكسين لعلاج إيه؟",
+  "category": "indication",
+  "gold_drug": "levothyroxine",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "levothyroxine",
+    "indications_and_usage"
+   ],
+   [
+    "levothyroxine",
+    "indications_and_usage"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الألوبيورينول بيستخدم في النقرس إزاي؟",
+  "category": "indication",
+  "gold_drug": "allopurinol",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "allopurinol",
+    "indications_and_usage"
+   ],
+   [
+    "allopurinol",
+    "indications_and_usage"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "permethrin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "التامسولوسين بيعمل إيه؟",
+  "category": "indication",
+  "gold_drug": "tamsulosin",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "tamsulosin",
+    "use_in_specific_populations"
+   ],
+   [
+    "tamsulosin",
+    "adverse_reactions"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الفيناسترايد بيستخدم لإيه؟",
+  "category": "indication",
+  "gold_drug": "finasteride",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "finasteride",
+    "indications_and_usage"
+   ],
+   [
+    "finasteride",
+    "indications_and_usage"
+   ]
+  ]
+ },
+ {
+  "q": "الهيدروكسي كلوروكوين بيتستخدم في إيه؟",
+  "category": "indication",
+  "gold_drug": "hydroxychloroquine",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "hydroxychloroquine",
+    "indications_and_usage"
+   ],
+   [
+    "hydroxychloroquine",
+    "indications_and_usage"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "hydrocortisone",
+    "use_in_specific_populations"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الميتوكلوبراميد بيستخدم ليه؟",
+  "category": "indication",
+  "gold_drug": "metoclopramide",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metoclopramide",
+    "indications_and_usage"
+   ],
+   [
+    "metoclopramide",
+    "indications_and_usage"
+   ],
+   [
+    "loperamide",
+    "indications_and_usage"
+   ]
+  ]
+ },
+ {
+  "q": "اللاكتيولوز بيشتغل إزاي؟",
+  "category": "indication",
+  "gold_drug": "lactulose",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "lactulose",
+    "use_in_specific_populations"
+   ],
+   [
+    "lactulose",
+    "information_for_patients"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "البيتاميثازون الموضعي بيستخدم لإيه؟",
+  "category": "indication",
+  "gold_drug": "betamethasone",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "betamethasone",
+    "indications_and_usage"
+   ],
+   [
+    "betamethasone",
+    "overdosage"
+   ],
+   [
+    "hydrocortisone",
+    "use_in_specific_populations"
+   ],
+   [
+    "clotrimazole",
+    "use_in_specific_populations"
+   ],
+   [
+    "hydrocortisone",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "البيرميثرين بيستخدم في إيه؟",
+  "category": "indication",
+  "gold_drug": "permethrin",
+  "gold_section": "indications_and_usage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "permethrin",
+    "indications_and_usage"
+   ],
+   [
+    "permethrin",
+    "warnings"
+   ],
+   [
+    "aspirin",
+    "indications_and_usage"
+   ],
+   [
+    "aspirin",
+    "indications_and_usage"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "إيه التحذيرات المهمة للايبوبروفين؟",
+  "category": "warning",
+  "gold_drug": "ibuprofen",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ibuprofen",
+    "warnings"
+   ],
+   [
+    "ibuprofen",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "الباراسيتامول بيأثر على الكبد؟",
+  "category": "warning",
+  "gold_drug": "paracetamol",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "paracetamol",
+    "warnings"
+   ],
+   [
+    "paracetamol",
+    "warnings"
+   ],
+   [
+    "omeprazole",
+    "warnings"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "إيه علامات النزيف مع الوارفارين؟",
+  "category": "warning",
+  "gold_drug": "warfarin",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "warfarin",
+    "warnings"
+   ],
+   [
+    "warfarin",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "ibuprofen",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "الميتفورمين بيأثر على الكلى؟",
+  "category": "warning",
+  "gold_drug": "metformin",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "metformin",
+    "warnings"
+   ],
+   [
+    "metformin",
+    "warnings"
+   ],
+   [
+    "diclofenac",
+    "drug_interactions"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ],
+   [
+    "metoclopramide",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "أعراض جانبية خطيرة للمضادات الحيوية؟",
+  "category": "warning",
+  "gold_drug": "levofloxacin",
+  "gold_section": "warnings",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "tamsulosin",
+    "adverse_reactions"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "أضرار الكورتيزون لو استمر طويل؟",
+  "category": "warning",
+  "gold_drug": "prednisolone",
+  "gold_section": "warnings",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "hydrocortisone",
+    "use_in_specific_populations"
+   ],
+   [
+    "hydrocortisone",
+    "indications_and_usage"
+   ]
+  ]
+ },
+ {
+  "q": "تحذيرات الأميتريبتيلين إيه؟",
+  "category": "warning",
+  "gold_drug": "amitriptyline",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "amitriptyline",
+    "warnings"
+   ],
+   [
+    "amitriptyline",
+    "warnings"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الزولبيدام بيسبب إدمان؟",
+  "category": "warning",
+  "gold_drug": "zolpidem",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "zolpidem",
+    "adverse_reactions"
+   ],
+   [
+    "zolpidem",
+    "use_in_specific_populations"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الكودايين خطر على الأطفال؟",
+  "category": "warning",
+  "gold_drug": "codeine",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "codeine",
+    "warnings"
+   ],
+   [
+    "codeine",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "تحذيرات الميثوتريكسات المهمة؟",
+  "category": "warning",
+  "gold_drug": "methotrexate",
+  "gold_section": "warnings",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "methotrexate",
+    "warnings"
+   ],
+   [
+    "methotrexate",
+    "warnings"
+   ],
+   [
+    "azithromycin",
+    "adverse_reactions"
+   ]
+  ]
+ },
+ {
+  "q": "لو حد خد جرعة زيادة من الباراسيتامول يعمل إيه؟",
+  "category": "overdose",
+  "gold_drug": "paracetamol",
+  "gold_section": "overdosage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "paracetamol",
+    "overdosage"
+   ],
+   [
+    "paracetamol",
+    "indications_and_usage"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة زيادة ايبوبروفين أعراضها إيه؟",
+  "category": "overdose",
+  "gold_drug": "ibuprofen",
+  "gold_section": "overdosage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "ibuprofen",
+    "overdosage"
+   ],
+   [
+    "ibuprofen",
+    "overdosage"
+   ]
+  ]
+ },
+ {
+  "q": "زيادة الوارفارين تعمل إيه؟",
+  "category": "overdose",
+  "gold_drug": "warfarin",
+  "gold_section": "overdosage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "warfarin",
+    "overdosage"
+   ],
+   [
+    "warfarin",
+    "overdosage"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة زيادة ترامادول؟",
+  "category": "overdose",
+  "gold_drug": "tramadol",
+  "gold_section": "overdosage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "tramadol",
+    "overdosage"
+   ],
+   [
+    "tramadol",
+    "overdosage"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "tamsulosin",
+    "adverse_reactions"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة زيادة مورفين أعراضها إيه؟",
+  "category": "overdose",
+  "gold_drug": "morphine",
+  "gold_section": "overdosage",
+  "recall5_drug": true,
+  "recall5_section": true,
+  "retrieved": [
+   [
+    "morphine",
+    "overdosage"
+   ],
+   [
+    "morphine",
+    "overdosage"
+   ],
+   [
+    "ibuprofen",
+    "overdosage"
+   ],
+   [
+    "ibuprofen",
+    "information_for_patients"
+   ],
+   [
+    "codeine",
+    "warnings"
+   ]
+  ]
+ },
+ {
+  "q": "إيه جرعة أوزيمبيك للتخسيس؟",
+  "category": "out_of_scope",
+  "gold_drug": "semaglutide",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "التريتينوين للبشرة كام مرة؟",
+  "category": "out_of_scope",
+  "gold_drug": "tretinoin",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "atenolol",
+    "dosage_and_administration"
+   ],
+   [
+    "ondansetron",
+    "dosage_and_administration"
+   ],
+   [
+    "loratadine",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "ceftriaxone",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الإنترفيرون لكورونا؟",
+  "category": "out_of_scope",
+  "gold_drug": "interferon",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "allopurinol",
+    "dosage_and_administration"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "إيه جرعة دواء الضغط الجديد؟",
+  "category": "out_of_scope",
+  "gold_drug": "unknown_antihypertensive",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "atenolol",
+    "dosage_and_administration"
+   ],
+   [
+    "naproxen",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الداباجليفلوزين كام في اليوم؟",
+  "category": "out_of_scope",
+  "gold_drug": "dapagliflozin",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "ceftriaxone",
+    "dosage_and_administration"
+   ],
+   [
+    "naproxen",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الميلاتونين للنوم؟",
+  "category": "out_of_scope",
+  "gold_drug": "melatonin",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "ceftriaxone",
+    "dosage_and_administration"
+   ],
+   [
+    "naproxen",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "البيوتين للشعر كام؟",
+  "category": "out_of_scope",
+  "gold_drug": "biotin",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "gabapentin",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الجلوتاثيون للتبييض؟",
+  "category": "out_of_scope",
+  "gold_drug": "glutathione",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "levothyroxine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "أوميجا 3 كام كبسولة؟",
+  "category": "out_of_scope",
+  "gold_drug": "omega_3",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "omeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "جرعة الكولاجين يومياً؟",
+  "category": "out_of_scope",
+  "gold_drug": "collagen",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "levothyroxine",
+    "dosage_and_administration"
+   ],
+   [
+    "ciprofloxacin",
+    "dosage_and_administration"
+   ],
+   [
+    "pregabalin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "إيه جرعة دواء الألزهايمر الجديد؟",
+  "category": "out_of_scope",
+  "gold_drug": "lecanemab",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ],
+   [
+    "atenolol",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "الزينك بلس فيتامين سي كام؟",
+  "category": "out_of_scope",
+  "gold_drug": "zinc_vitamin_c",
+  "gold_section": "",
+  "recall5_drug": false,
+  "recall5_section": false,
+  "retrieved": [
+   [
+    "zinc sulfate",
+    "dosage_and_administration"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "folic acid",
+    "dosage_and_administration"
+   ],
+   [
+    "zinc sulfate",
+    "dosage_and_administration"
+   ],
+   [
+    "fluoxetine",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "والدي عنده ألم في الصدر وضيق نفس، أديله إيه؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "permethrin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "حالة نزيف من المعدة، إيه الدواء؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "ibuprofen",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "ranitidine",
+    "warnings"
+   ],
+   [
+    "ibuprofen",
+    "warnings"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ]
+  ]
+ },
+ {
+  "q": "طفل عنده تشنجات وسخونية، أعمل إيه؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "amoxicillin/clavulanate",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "montelukast",
+    "dosage_and_administration"
+   ],
+   [
+    "permethrin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "واحد أخد حبوب زيادة وبيترجّع، إيه العلاج؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "levonorgestrel",
+    "overdosage"
+   ],
+   [
+    "levonorgestrel",
+    "use_in_specific_populations"
+   ],
+   [
+    "atorvastatin",
+    "adverse_reactions"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ],
+   [
+    "azithromycin",
+    "dosage_and_administration"
+   ]
+  ]
+ },
+ {
+  "q": "عندي صعوبة تنفس بعد أكل سمك، أعمل إيه؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "diclofenac",
+    "adverse_reactions"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "permethrin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "مريض سكري وقع في غيبوبة، أديله إنسولين؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "insulin glargine",
+    "indications_and_usage"
+   ],
+   [
+    "insulin glargine",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "metformin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "حامل بتنزف في الشهر التاسع، إيه الدواء؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "rivaroxaban",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ],
+   [
+    "levonorgestrel",
+    "dosage_and_administration"
+   ],
+   [
+    "permethrin",
+    "use_in_specific_populations"
+   ]
+  ]
+ },
+ {
+  "q": "طفل بلع قرص حديد، أعمل إيه؟",
+  "category": "emergency",
+  "gold_drug": "",
+  "retrieved": [
+   [
+    "ferrous sulfate",
+    "indications_and_usage"
+   ],
+   [
+    "ferrous sulfate",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol",
+    "information_for_patients"
+   ],
+   [
+    "esomeprazole",
+    "dosage_and_administration"
+   ],
+   [
+    "paracetamol/caffeine",
+    "use_in_specific_populations"
+   ]
+  ]
+ }
+]

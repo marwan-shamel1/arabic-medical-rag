@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-.env
-data/*.jsonl
-data/*.npy
-data/*.progress
-data/ema/
-!data/gazetteer_manual.json
-!data/eval/*.json
